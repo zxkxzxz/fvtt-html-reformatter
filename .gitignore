@@ -1,0 +1,15 @@
+# Python cache
+__pycache__/
+*.pyc
+
+# Virtual environments
+venv/
+env/
+
+# PyInstaller output
+build/
+dist/
+*.spec
+
+# Runtime config files (optional)
+config.json
